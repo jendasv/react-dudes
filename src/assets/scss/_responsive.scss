@@ -1,0 +1,11 @@
+//
+//	RESPONSIVE MEDIA QUERIES
+// ------------------------------------------------------
+@use 'variables' as *;
+@use 'mixins' as *;
+@media ( max-width: $width-sm ) {
+
+	article {
+		@include font-size(12);
+	}
+}

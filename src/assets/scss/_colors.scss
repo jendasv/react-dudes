@@ -1,0 +1,41 @@
+//
+//	COLORS
+// ------------------------------------------------------
+@use 'sass:list';
+@use 'variables' as *;
+
+$len: list.length($dude-colors);
+//@for $i from 1 through $len {
+//    $color: list.nth($dude-colors, $i);
+//
+//	  //li:nth-child(#{$len}n+#{$i}) article {
+//  dude-item:nth-of-type(#{$len}n+#{$i}) li article {
+//      background: $color;
+//    }
+//}
+
+@for $i from 1 through $len {
+  $color: list.nth($dude-colors, $i);
+
+  li:nth-child(#{$len}n+#{$i}) article { background: $color; }
+}
+/*li:nth-child(5n+1) li article {
+  background: #3b9ae1
+}
+
+li:nth-child(5n+2) article {
+  background: #f6be00
+}
+
+li:nth-child(5n+3) article {
+  background: #e64134
+}
+
+li:nth-child(5n+4) article {
+  background: #eb70b1
+}
+
+li:nth-child(5n+5) article {
+  background: #0f1a5f
+}*/
+

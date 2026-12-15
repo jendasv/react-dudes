@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "who": "Ice King",
+    "what": "ICY!",
+    "cool": 60
+  },
+  {
+    "id": 2,
+    "who": "Finn the Human",
+    "what": "Let's safe humanity!",
+    "cool": 0
+  },
+  {
+    "id": 3,
+    "who": "Jake the Dog",
+    "what": "Jake the Dog",
+    "cool": 11
+  },
+  {
+    "id": 4,
+    "who": "Princess Bubblegum",
+    "what": "Bubblegum!",
+    "cool": 30
+  }
+]
